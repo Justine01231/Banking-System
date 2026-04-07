@@ -1,0 +1,33 @@
+export declare class BankApp {
+    private rl;
+    private session;
+    private currentCustomer;
+    constructor();
+    private prompt;
+    private promptRequired;
+    private seedAdmin;
+    start(): Promise<void>;
+    private mainMenu;
+    private handleLogin;
+    private handleRegister;
+    private customerDashboard;
+    private viewMyAccounts;
+    private openNewAccount;
+    private pickAccount;
+    private doDeposit;
+    private doWithdraw;
+    private doTransfer;
+    private viewTransactionHistory;
+    private viewAccountDetails;
+    private doApplyInterest;
+    private viewProfile;
+    private changePassword;
+    private adminDashboard;
+    private adminViewStats;
+    private adminViewCustomers;
+    private adminSearchCustomers;
+    private adminViewAccounts;
+    private adminViewTransactions;
+    private adminToggleFreeze;
+    private adminCloseAccount;
+}

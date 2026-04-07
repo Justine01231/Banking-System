@@ -1,0 +1,11 @@
+export declare const APP_NAME = "Metro Digital Bank";
+export declare const SESSION_DURATION_HOURS = 8;
+export declare const SAVINGS_INTEREST_RATE = 0.025;
+export declare const CHECKING_OVERDRAFT_LIMIT = 10000;
+export declare const BUSINESS_OVERDRAFT_LIMIT = 50000;
+export declare const MIN_OPENING_BALANCE_SAVINGS = 500;
+export declare const MIN_OPENING_BALANCE_CHECKING = 1000;
+export declare const MIN_OPENING_BALANCE_BUSINESS = 5000;
+export declare const MIN_TRANSACTION_AMOUNT = 1;
+export declare const ADMIN_EMAIL = "admin@metrobank.ph";
+export declare const ADMIN_PASSWORD = "admin123";

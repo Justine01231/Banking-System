@@ -1,0 +1,10 @@
+import { AccountType, BankResponse, Currency } from "../types";
+export declare function generateId(): string;
+export declare function generateAccountNumber(type: AccountType): string;
+export declare function generateReference(): string;
+export declare function generateToken(): string;
+export declare function formatCurrency(amount: number, currency: Currency): string;
+export declare function formatDate(date: Date): string;
+export declare function ok<T>(data: T, message: string): BankResponse<T>;
+export declare function fail<T>(message: string, errorCode?: string): BankResponse<T>;
+export declare function maskAccountNumber(num: string): string;
